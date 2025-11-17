@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV - Roihanul Falakil Amin</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0a0f1f;
+      color: #e2e8f0;
+      line-height: 1.6;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      background: #111827;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 5px 35px rgba(0, 0, 0, 0.6);
+    }
+
+    .profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00bfff;
+  box-shadow: 0 0 15px rgba(0, 191, 255, 0.4);
+}
+
+    header {
+      background: linear-gradient(135deg, #020617, #1f2937);
+      color: #f8fafc;
+      padding: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      border-bottom: 1px solid #374151;
+    }
+
+    .initials {
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+      width: 90px;
+      height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      font-weight: bold;
+      color: #38bdf8;
+      animation: glow 2s infinite alternate ease-in-out;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 10px #38bdf842; }
+      to { box-shadow: 0 0 20px #38bdf87a; }
+    }
+
+    .info h1 { margin: 0; font-size: 1.7rem; }
+    .info p { font-size: 0.9rem; color: #94a3b8; }
+
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    aside {
+      flex: 1 1 30%;
+      background: #0f172a;
+      padding: 1.7rem;
+      border-right: 1px solid #1f2937;
+    }
+
+    aside h4 {
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+      color: #6b7280;
+      margin-top: 1.6rem;
+    }
+
+    aside p, aside li {
+      font-size: 0.85rem;
+      color: #cdd5e1;
+    }
+
+    ul { padding-left: 1.3rem; margin-top: 0.5rem; }
+    li { margin: 0.4rem 0; }
+
+    main {
+      flex: 1 1 70%;
+      padding: 2rem;
+      background: #111827;
+    }
+
+    h2, h3 {
+      color: #38bdf8;
+      margin-bottom: 0.7rem;
+    }
+
+    .edu, .exp {
+      margin-bottom: 1rem;
+    }
+
+    .time {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      margin-top: 0.5rem;
+      margin-right: 0.5rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.15); }
+
+    .blue { background: #3b82f6; color: #fff; }
+    .green { background: #25D366; color: #fff; }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.75rem;
+      color: #64748b;
+      border-top: 1px solid #1f2937;
+      background: #0f172a;
+    }
+
+    @media(max-width: 768px) {
+      .content { flex-direction: column; }
+      aside { border-right: none; border-bottom: 1px solid #1f2937; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+<header>
+  <img src="avatar.jpg" alt="Foto Profil" class="profile-pic" />
+  <div class="info">
+    <h1>Roihanul Falakil Amin</h1>
+    <p>Teknologi Informasi</p>
+    <p>Depok, Indonesia</p>
+  </div>
+</header>
+
+    <div class="content">
+
+      <aside>
+        <h4>Kontak</h4>
+        <p>Email: Roihanul06@gmail.com</p>
+        <p>Telepon: 0859-6025-0219</p>
+        <p>TTL: Kediri, 6 Januari 2001</p>
+        <p>Alamat: JL.Raya Muchtar Gg.Poncol Sawangan Lama</p>
+
+        <h4>Technical Skills</h4>
+        <ul>
+          <li>Microsoft Excel (Pivot, Lookup, Dashboard)</li>
+          <li>SQL (MySQL/XAMPP)</li>
+          <li>PHP (CRUD Basic)</li>
+          <li>Debugging Website</li>
+          <li>Data Cleaning & Rekap</li>
+        </ul>
+
+        <h4>Soft Skills</h4>
+        <ul>
+          <li>Komunikatif</li>
+          <li>Disiplin & Teliti</li>
+          <li>Problem Solving</li>
+          <li>Adaptif & Kerja Tim</li>
+        </ul>
+
+        <h4>Keahlian</h4>
+        <ul>
+<li>HTML, CSS, JavaScript (Dasar)</li>
+<li>PHP (Pemula - Proses belajar)</li>
+<li>Data Analyst (Excel, Pivot, Charting)</li>
+<li>SPSS (Pengolahan Data Statistik)</li>
+<li>Microsoft Word / Excel Expert</li>
+        </ul>
+
+      </aside>
+
+      <main>
+
+        <section>
+          <h2>Profil Singkat</h2>
+          <p>
+            Lulusan S1 Teknologi Informasi IPK 3.30, memiliki minat kuat dalam bidang Data Analysis, PHP Program,dan Web Developer. Berpengalaman sebagai Koordinator IT, mengelola data, debugging website, serta analisis laporan. Terbiasa dengan Excel, dan validasi data. Memiliki karakter disiplin, teliti, dan mampu bekerja dengan tanggung jawab tinggi.
+          </p>
+        </section>
+
+        <section>
+          <h3>Pendidikan</h3>
+          <div class="edu">
+            <p><b>S1 Teknologi Informasi</b> — UBSI Margonda</p>
+            <p class="time">2019 - 2024</p>
+          </div>
+          <p>Judul Skripsi: Analisis Implementasi Teknologi Blockchain dalam Optimalisasi Persediaan Kripto Melalui Metode Supply Chain Management</p>
+        </section>
+
+        <section>
+          <h3>Praktik Kerja Lapangan</h3>
+
+          <div class="exp">
+            <p><b>Koordinator IT – Setara Institute</b></p>
+            <p class="time">Agustus - Desember 2023</p>
+            <ul>
+              <li>Riset data lintas provinsi</li>
+              <li>Kumpulkan data diskriminasi sosial</li>
+              <li>Debugging & maintenance website Setara Institute</li>
+              <li>Validasi data & verifikasi website admin</li>
+            </ul>
+          </div>
+
+          <div class="exp">
+            <p><b>Asisten Penjualan – Usaha Keluarga</b></p>
+            <ul>
+              <li>Mengelola pelayanan pelanggan</li>
+              <li>Pencatatan transaksi & promosi</li>
+            </ul>
+          </div>
+
+        </section>
+
+        <section>
+          <h3>Sertifikasi</h3>
+          <ul>
+            <li>BNSP – Analis Program (2023)
+                <a href="analisis_program.pdf" target="_blank" class="btn blue" style="padding:4px 10px;font-size:0.75rem;">Buka Sertifikat</a>
+            </li>
+            <li>BNSP – Network Administrator Madya (2024)
+                <a href="Sertif_madya.pdf" target="_blank" class="btn blue" style="padding:4px 10px;font-size:0.75rem;">Buka Sertifikat</a>
+            </li>
+            <li>TOEFL Score 427 – UBSI</li>
+
+          </ul>
+        </section>
+
+        <section>
+          <h3>Link Portfolio</h3>
+          <p>
+            <a href="https://github.com/roihanul06" target="_blank" class="btn blue">GitHub</a>
+            <a href="https://linkedin.com/in/roihanul-falakil-amin-209721285" target="_blank" class="btn blue">LinkedIn</a>
+          </p>
+        </section>
+
+        <a href="mailto:Roihanul06@gmail.com" class="btn blue">✉️ Kirim Email</a>
+        <a href="https://wa.me/6285960250219" target="_blank" class="btn green">💬 WhatsApp</a>
+
+      </main>
+    </div>
+
+    <footer>
+      Terakhir diperbarui: <span id="date"></span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('date').textContent = new Date().toLocaleDateString('id-ID');
+  </script>
+
+</body>
+</html>
